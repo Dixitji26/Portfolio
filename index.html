@@ -125,7 +125,6 @@
             opacity: 0.94;
             transition: transform 0.4s ease;
         }
-        /* For tall speaker flyers so text doesn't get cut off */
         .gallery-card img.poster-fit {
             object-fit: contain;
             background: radial-gradient(circle at center, #111c33 0%, #060a14 100%);
@@ -242,6 +241,15 @@
         .ref-title { font-size: 0.82rem; color: var(--text-muted); }
         .ref-email { font-size: 0.8rem; color: var(--accent); text-decoration: none; display: inline-block; margin-top: 4px; }
 
+        /* Sidebar News & Updates */
+        .news-item { margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px dashed var(--border); }
+        .news-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .news-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 3px; }
+        .news-date { font-size: 0.72rem; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+        .news-tag { font-size: 0.66rem; font-weight: 600; padding: 2px 6px; border-radius: 4px; background: var(--accent-light); color: var(--accent); }
+        .news-title { font-size: 0.85rem; font-weight: 600; color: var(--primary); line-height: 1.35; }
+        .news-desc { font-size: 0.78rem; color: var(--text-muted); margin-top: 2px; }
+
         /* Sidebar Recent Publications */
         .sidebar-pub-item { margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px dashed var(--border); }
         .sidebar-pub-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
@@ -298,7 +306,7 @@
                     <a href="https://scholar.google.com/citations?user=1jGILnUAAAAJ&hl=en" target="_blank" class="btn-badge"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
                     <a href="https://github.com/Dixitji26" target="_blank" class="btn-badge"><i class="fa-brands fa-github"></i> GitHub</a>
                     <a href="https://linkedin.com/in/shasank-dixit-250851212" target="_blank" class="btn-badge"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                   <!-- <a href="https://dixitji26.github.io" target="_blank" class="btn-badge"><i class="fa-solid fa-globe"></i> Portfolio</a> -->
+                    <a href="https://dixitji26.github.io" target="_blank" class="btn-badge"><i class="fa-solid fa-globe"></i> Portfolio</a>
                     <a href="mailto:shasankdixit1.0@gmail.com" class="btn-badge"><i class="fa-solid fa-envelope"></i> Email</a>
                     <a href="tel:9932930209" class="btn-badge"><i class="fa-solid fa-phone"></i> +91 9932930209</a>
                 </div>
@@ -348,7 +356,7 @@
 
                         <!-- Slide 3: IIT Jodhpur Booth Showcase -->
                         <div class="gallery-card">
-                            <img src="IMC_Booth_IITJ_cropped.png" alt="IIT Jodhpur Exhibition Booth at IMC 2026" style="object-position: center center;">
+                            <img src="IMC_Booth_IITJ_cropped.jpg" alt="IIT Jodhpur Exhibition Booth at IMC 2026" style="object-position: center center;">
                             <div class="gallery-overlay">
                                 <span class="gallery-tag">Research Exhibition • Oct 2026</span>
                                 <div class="gallery-title">IIT Jodhpur Pavilion — SecSemCom-B5G</div>
@@ -391,7 +399,7 @@
                             <img src="DoT.png" alt="DoT Grant">
                             <div class="gallery-overlay">
                                 <span class="gallery-tag">Research Grant • Aug 2026</span>
-                                <div class="gallery-title">Awarded ₹1 Lakh Prototype Seed Grant</div>
+                                <div class="gallery-title">₹1 Lakh DoT Research Grant</div>
                                 <div class="gallery-desc">Received grant from the Department of Telecommunications (DoT), Govt. of India for 5G/6G innovation.</div>
                             </div>
                         </div>
@@ -472,7 +480,14 @@ networks.</p>
                         <span>Nov 2026</span>
                     </div>
                     <div class="timeline-sub">APAC AI for Science DevFest 2026 • Google Researcher Groups (GDG AI for Science)</div>
-                    <div class="timeline-desc">Delivered an invited technical talk presenting scalable multicast-and-aggregate collective communication primitives for distributed Mixture-of-Experts (MoE) AI workloads.</div>
+                    <div class="timeline-desc">
+                        Selected as a Speaker at the <strong>AI4Science APAC</strong> session by <strong>Google Researcher Group</strong> to present scalable multicast-and-aggregate collective communication primitives for distributed Mixture-of-Experts (MoE) AI workloads.
+                        <div style="margin-top: 8px;">
+                            <a href="https://www.youtube.com/watch?v=6dS46OwzFk8&t=544s" target="_blank" class="btn-badge" style="color: var(--accent); border-color: #bfdbfe; background: var(--accent-light);">
+                                <i class="fa-brands fa-youtube" style="color: #dc2626;"></i> Video Presentation
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -482,6 +497,14 @@ networks.</p>
                     <div class="header-title-group">
                         <i class="fa-solid fa-trophy"></i>
                         <h2>Honors & Academic Awards</h2>
+                    </div>
+                </div>
+
+                <div class="award-item">
+                    <div class="award-year">Dec 2026</div>
+                    <div>
+                        <div class="award-title"><i class="fa-solid fa-award" style="color:var(--gold);"></i> ACM India Anveshan Setu Fellow</div>
+                        <div class="award-org">Selected for the prestigious ACM India Research Mentorship & Exchange Fellowship.</div>
                     </div>
                 </div>
 
@@ -566,18 +589,18 @@ networks.</p>
                 <div class="pub-category">
                     <i class="fa-solid fa-chalkboard-user"></i> Conference Proceedings
                 </div>
-                
+
                 <div class="pub-item">
                     <span class="pub-status" style="background:#dcfce7; color:#15803d;">Accepted</span>
-                    <a href="#" class="pub-title">DRL-Driven Split-Aware Function Placement and Optical Provisioning for vRAN Slicing (2027)</a>
+                    <a href="#" class="pub-title">DiffEx-SC: Extreme Compression for Semantic Communication Using Diffusion Models (2027)</a>
                     <div class="pub-authors"><strong>S. Dixit*</strong>, M. Ramnani*, S. Sharma (*Equal Contribution)</div>
                     <div class="pub-venue">IEEE Consumer Communications & Networking Conference (CCNC), Las Vegas, USA, January 2027</div>
                 </div>
 
                 <div class="pub-item">
                     <span class="pub-status" style="background:#dcfce7; color:#15803d;">Accepted</span>
-                    <a href="#" class="pub-title">DiffEx-SC: Extreme Compression for Semantic Communication Using Diffusion Models (2027)</a>
-                    <div class="pub-authors"><strong>S. Dixit</strong>, S. Sharma </div>
+                    <a href="#" class="pub-title">DRL-Driven Split-Aware Function Placement and Optical Provisioning for vRAN Slicing (2027)</a>
+                    <div class="pub-authors"><strong>S. Dixit*</strong>, M. Ramnani*, S. Sharma (*Equal Contribution)</div>
                     <div class="pub-venue">IEEE Consumer Communications & Networking Conference (CCNC), Las Vegas, USA, January 2027</div>
                 </div>
 
@@ -596,7 +619,7 @@ networks.</p>
                 <div class="pub-item last-in-group">
                     <span class="pub-status">In Progress</span>
                     <a href="#" class="pub-title">MIND: Multi-Tenant In-Network DNN Inference and Dynamic Orchestration using DRL in Fat-Tree Datacenters</a>
-                    <div class="pub-authors"><strong>S. Dixit</strong>, S. Sharma</div>
+                    <div class="pub-authors"><strong>S. Dixit</strong>, Dr. S. Sharma</div>
                 </div>
             </section>
 
@@ -643,7 +666,7 @@ networks.</p>
                         <span>2025 – Present</span>
                     </div>
                     <div class="timeline-sub">Indian Institute of Technology Jodhpur (IIT Jodhpur)</div>
-                    <div class="timeline-desc">CGPA: 8.2. Coursework: Machine Learning, Learning on Graphs, Advanced Algorithms, Deep Learning, Cybersecurity.</div>
+                    <div class="timeline-desc">CGPA: 8.00. Coursework: Machine Learning, Learning on Graphs, Advanced Algorithms, Deep Learning, Cybersecurity.</div>
                 </div>
 
                 <div class="timeline-item">
@@ -651,7 +674,7 @@ networks.</p>
                         <span>M.Sc. in Computer Science</span>
                         <span>2021 – 2023</span>
                     </div>
-                    <div class="timeline-sub">Visva-Bharati (INI) </div>
+                    <div class="timeline-sub">Visva Bharati University</div>
                     <div class="timeline-desc">CGPA: 7.60. Thesis: EdgeSAGE: Leveraging Edge Features for Enhanced Node Classification in GNNs.</div>
                 </div>
             </section>
@@ -673,16 +696,54 @@ networks.</p>
                     </div>
                     <div class="ref-card">
                         <div class="ref-name">Dr. Debaditya Barman</div>
-                        <div class="ref-title">Assistant Professor, CS</div>
-                        <div class="ref-title">Visva-Bharati</div>
+                        <div class="ref-title">Associate Professor, CS</div>
+                        <div class="ref-title">Visva Bharati University</div>
                         <a href="mailto:debbarmanhere@gmail.com" class="ref-email"><i class="fa-solid fa-envelope"></i> debbarmanhere@gmail.com</a>
                     </div>
                 </div>
             </section>
         </main>
 
-        <!-- Sidebar Section: Recent Publications -->
+        <!-- Sidebar Section -->
         <aside>
+            <!-- Recent News & Updates -->
+            <section>
+                <div class="section-header">
+                    <div class="header-title-group">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        <h2>Recent News</h2>
+                    </div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-meta">
+                        <span class="news-date">Dec 2026</span>
+                        <span class="news-tag">Fellowship</span>
+                    </div>
+                    <div class="news-title">Selected as an ACM India Anveshan Setu Fellow!</div>
+                    <div class="news-desc">Selected for the ACM India research mentorship and exchange program.</div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-meta">
+                        <span class="news-date">Nov 2026</span>
+                        <span class="news-tag">Talk</span>
+                    </div>
+                    <div class="news-title">Invited Speaker at Google AI4Science APAC DevFest 2026</div>
+                    <div class="news-desc">Presented LeafSum for distributed Mixture-of-Experts AI communication.</div>
+                </div>
+
+                <div class="news-item">
+                    <div class="news-meta">
+                        <span class="news-date">Oct 2026</span>
+                        <span class="news-tag">Award</span>
+                    </div>
+                    <div class="news-title">5G Innovation Hackathon Award at IMC 2026</div>
+                    <div class="news-desc">Felicitated and showcased SecSemCom-B5G at Yashobhoomi, New Delhi.</div>
+                </div>
+            </section>
+
+            <!-- Recent Publications -->
             <section>
                 <div class="section-header">
                     <div class="header-title-group">
@@ -697,6 +758,15 @@ networks.</p>
                         <span class="sidebar-pub-badge">Accepted</span>
                     </div>
                     <a href="#publications" class="sidebar-pub-title">DiffEx-SC: Extreme Compression for Semantic Communication Using Diffusion Models</a>
+                    <div class="sidebar-pub-venue">IEEE CCNC 2027, Las Vegas, USA</div>
+                </div>
+
+                <div class="sidebar-pub-item">
+                    <div class="sidebar-pub-meta">
+                        <span class="sidebar-pub-year">Jan 2027 • Conference</span>
+                        <span class="sidebar-pub-badge">Accepted</span>
+                    </div>
+                    <a href="#publications" class="sidebar-pub-title">DRL-Driven Split-Aware Function Placement and Optical Provisioning for vRAN Slicing</a>
                     <div class="sidebar-pub-venue">IEEE CCNC 2027, Las Vegas, USA</div>
                 </div>
 
